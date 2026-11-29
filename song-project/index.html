@@ -155,7 +155,7 @@ body:has(#nowBar:not([hidden])) .sub{top:52px}
 </head>
 <body>
 <div class="nowbar" id="nowBar" hidden><span id="nowTxt"></span><button id="stopAll">■ 全部止める</button></div>
-<header><h1>アカペラ曲プロジェクト<small>試作 v0.3.1</small></h1>
+<header><h1>アカペラ曲プロジェクト<small>試作 v0.3.2</small></h1>
 <label>基準 A4 <select id="a4"><option>438</option><option>440</option><option>441</option><option selected>442</option><option>443</option></select></label></header>
 <main>
 
@@ -420,7 +420,8 @@ const css=v=>{probe.style.color=`var(${v})`;return getComputedStyle(probe).color
 
 /* ---------- audio ---------- */
 let ctx,master;
-function ac(){if(!ctx){try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}ctx=new(window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=.7;const comp=ctx.createDynamicsCompressor();master.connect(comp);comp.connect(ctx.destination)}if(ctx.state==='suspended')ctx.resume();return ctx}
+const setSession=t=>{try{if(navigator.audioSession&&navigator.audioSession.type!==t)navigator.audioSession.type=t}catch(e){}};
+function ac(){if(!ctx){setSession('playback');ctx=new(window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=.7;const comp=ctx.createDynamicsCompressor();master.connect(comp);comp.connect(ctx.destination)}if(ctx.state==='suspended')ctx.resume();return ctx}
 function voice(m,kind,t0,dest,vel=1){
  const c=ac();t0=t0??c.currentTime;const f=hz(m),g=c.createGain();g.gain.setValueAtTime(0,t0);const ns=[];
  if(kind==='pipe'){const o=c.createOscillator(),o2=c.createOscillator(),lp=c.createBiquadFilter(),g2=c.createGain();o.type='sawtooth';o2.type='square';o.frequency.value=f;o2.frequency.value=f*1.003;lp.type='lowpass';lp.frequency.value=Math.min(f*3.5,5000);g2.gain.value=.2;o.connect(lp);o2.connect(g2);g2.connect(lp);lp.connect(g);ns.push(o,o2);g.gain.linearRampToValueAtTime(.2*vel,t0+.05)}
@@ -991,21 +992,22 @@ let stream=null,an=null,buf=null,tTimer=null,range=store.get('range',{lo:null,hi
 const rUI=()=>{$('rLo').textContent=range.lo==null?'—':nm(range.lo);$('rHi').textContent=range.hi==null?'—':nm(range.hi)};rUI();
 $('rReset').onclick=()=>{range={lo:null,hi:null};store.set('range',range);rUI()};
 function micFail(err){$('micWarn').classList.add('on');$('micWarn').textContent='マイクを使えませんでした。ブラウザのマイクの許可を確認してください（claude.ai 上で開いている場合は、仕組み上マイクが使えません）。'+(err&&err.name?'（'+err.name+'）':'')}
-async function getMic(){if(stream)return stream;if(!navigator.mediaDevices?.getUserMedia)throw new Error('unsupported');stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});return stream}
+async function getMic(){setSession('play-and-record');if(stream)return stream;if(!navigator.mediaDevices?.getUserMedia)throw new Error('unsupported');stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});return stream}
 function detect(b,sr){const n=b.length;let rms=0;for(let i=0;i<n;i++)rms+=b[i]*b[i];if(Math.sqrt(rms/n)<.012)return -1;let r1=0,r2=n-1;for(let i=0;i<n/2;i++)if(Math.abs(b[i])<.2){r1=i;break}for(let i=1;i<n/2;i++)if(Math.abs(b[n-i])<.2){r2=n-i;break}
  const x=b.slice(r1,r2),N=x.length,cc=new Float32Array(N);for(let l=0;l<N;l++){let s=0;for(let j=0;j<N-l;j++)s+=x[j]*x[j+l];cc[l]=s}let d=0;while(d<N-1&&cc[d]>cc[d+1])d++;let mx=-1,mp=-1;for(let i=d;i<N;i++)if(cc[i]>mx){mx=cc[i];mp=i}
  if(mp<1||mp>=N-1)return -1;const a=(cc[mp-1]+cc[mp+1]-2*cc[mp])/2,bb=(cc[mp+1]-cc[mp-1])/2,f=sr/(a?mp-bb/(2*a):mp);return f>60&&f<1400?f:-1}
 let stab={m:null,since:0};
+function micRelease(){if(tTimer||(rec&&rec.state==='recording'))return;if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;an=null}setSession('playback')}
 function tTick(){an.getFloatTimeDomainData(buf);const f=detect(buf,ctx.sampleRate);
  if(f<0){$('tNote').textContent='—';$('tHz').textContent='声を出してください';$('needle').style.left='50%';$('needle').classList.remove('ok');stab.m=null;return}
  const mf=69+12*Math.log2(f/A4),m=Math.round(mf),ct=Math.round((mf-m)*100);$('tNote').textContent=nm(m);$('tHz').textContent=`${f.toFixed(1)} Hz ・ ${ct>0?'+':''}${ct} セント`;$('needle').style.left=(50+ct)+'%';$('needle').classList.toggle('ok',Math.abs(ct)<=10);
  const now=performance.now();if(stab.m!==m)stab={m,since:now};else if(now-stab.since>400){let ch=false;if(range.lo==null||m<range.lo){range.lo=m;ch=true}if(range.hi==null||m>range.hi){range.hi=m;ch=true}if(ch){store.set('range',range);rUI()}}}
-$('micGo').onclick=async()=>{if(tTimer){clearInterval(tTimer);tTimer=null;$('micGo').textContent='マイクをオン';$('micGo').classList.remove('on');return}
+$('micGo').onclick=async()=>{if(tTimer){clearInterval(tTimer);tTimer=null;$('micGo').textContent='マイクをオン';$('micGo').classList.remove('on');micRelease();return}
  try{const s=await getMic(),c=ac();if(!an){const src=c.createMediaStreamSource(s);an=c.createAnalyser();an.fftSize=2048;buf=new Float32Array(an.fftSize);src.connect(an)}tTimer=setInterval(tTick,70);$('micGo').textContent='マイクをオフ';$('micGo').classList.add('on')}catch(e){micFail(e)}};
 let rec=null,chunks=[],nrec=0;
 $('recGo').onclick=async()=>{if(rec&&rec.state==='recording'){rec.stop();return}
  try{const s=await getMic();if(!window.MediaRecorder)throw new Error('MediaRecorder');rec=new MediaRecorder(s);chunks=[];const t0=Date.now();rec.ondataavailable=e=>e.data.size&&chunks.push(e.data);
-  rec.onstop=()=>{const url=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType||'audio/webm'})),li=document.createElement('li'),d=new Date();nrec++;li.innerHTML=`<div class="row sp"><b>メモ ${nrec}</b><span class="num" style="color:var(--mut);font-size:13px">${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')} ・ ${Math.round((Date.now()-t0)/1000)}秒</span></div><audio controls src="${url}"></audio>`;$('takes').prepend(li);$('recGo').textContent='録音する';$('recGo').classList.remove('on')};
+  rec.onstop=()=>{const url=URL.createObjectURL(new Blob(chunks,{type:rec.mimeType||'audio/webm'})),li=document.createElement('li'),d=new Date();nrec++;li.innerHTML=`<div class="row sp"><b>メモ ${nrec}</b><span class="num" style="color:var(--mut);font-size:13px">${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')} ・ ${Math.round((Date.now()-t0)/1000)}秒</span></div><audio controls src="${url}"></audio>`;$('takes').prepend(li);$('recGo').textContent='録音する';$('recGo').classList.remove('on');micRelease()};
   rec.start();$('recGo').textContent='止める';$('recGo').classList.add('on')}catch(e){micFail(e)}};
 
 document.addEventListener('visibilitychange',()=>{if(document.hidden){if(P.on)pStop();if(W.st==='play')wPause();if(M.on)mStop()}else if(ctx&&ctx.state!=='running')ctx.resume()});
