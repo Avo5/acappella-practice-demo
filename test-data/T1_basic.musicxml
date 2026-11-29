@@ -1,0 +1,2644 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work><work-title>ひだまりのうた（テスト曲1・基本）</work-title></work>
+  <identification>
+    <creator type="composer">テスト用オリジナル（Claude作成）</creator>
+    <rights>試作アプリのテスト用に作ったオリジナル曲。自由に使ってよい。</rights>
+    <encoding><software>scorelib.py (Claude)</software><encoding-date>2026-11-29</encoding-date><supports element="accidental" type="yes"/></encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Lead</part-name>
+      <part-abbreviation>Ld</part-abbreviation>
+      <score-instrument id="P1-I1"><instrument-name>Voice</instrument-name></score-instrument>
+      <midi-instrument id="P1-I1"><midi-program>54</midi-program></midi-instrument>
+    </score-part>
+    <score-part id="P2">
+      <part-name>Top</part-name>
+      <part-abbreviation>Tp</part-abbreviation>
+      <score-instrument id="P2-I1"><instrument-name>Voice</instrument-name></score-instrument>
+      <midi-instrument id="P2-I1"><midi-program>54</midi-program></midi-instrument>
+    </score-part>
+    <score-part id="P3">
+      <part-name>2nd</part-name>
+      <part-abbreviation>2nd</part-abbreviation>
+      <score-instrument id="P3-I1"><instrument-name>Voice</instrument-name></score-instrument>
+      <midi-instrument id="P3-I1"><midi-program>54</midi-program></midi-instrument>
+    </score-part>
+    <score-part id="P4">
+      <part-name>3rd</part-name>
+      <part-abbreviation>3rd</part-abbreviation>
+      <score-instrument id="P4-I1"><instrument-name>Voice</instrument-name></score-instrument>
+      <midi-instrument id="P4-I1"><midi-program>54</midi-program></midi-instrument>
+    </score-part>
+    <score-part id="P5">
+      <part-name>Bass</part-name>
+      <part-abbreviation>Bs</part-abbreviation>
+      <score-instrument id="P5-I1"><instrument-name>Voice</instrument-name></score-instrument>
+      <midi-instrument id="P5-I1"><midi-program>53</midi-program></midi-instrument>
+    </score-part>
+    <score-part id="P6">
+      <part-name>VP</part-name>
+      <part-abbreviation>VP</part-abbreviation>
+      <score-instrument id="P6-K"><instrument-name>Kick</instrument-name></score-instrument>
+      <score-instrument id="P6-S"><instrument-name>Snare</instrument-name></score-instrument>
+      <score-instrument id="P6-H"><instrument-name>Hi-Hat</instrument-name></score-instrument>
+      <midi-instrument id="P6-K"><midi-channel>10</midi-channel><midi-unpitched>37</midi-unpitched></midi-instrument>
+      <midi-instrument id="P6-S"><midi-channel>10</midi-channel><midi-unpitched>39</midi-unpitched></midi-instrument>
+      <midi-instrument id="P6-H"><midi-channel>10</midi-channel><midi-unpitched>43</midi-unpitched></midi-instrument>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1">
+      <attributes><divisions>12</divisions><key><fifths>-1</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
+      <direction placement="above"><direction-type><rehearsal>A</rehearsal></direction-type></direction>
+      <direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>92</per-minute></metronome></direction-type><sound tempo="92"/></direction>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ひ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>だ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ま</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>り</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>の</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>な</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>か</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>き</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>み</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>と</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>あ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>る</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>い</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>36</duration>
+        <voice>1</voice>
+        <type>half</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ち</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>い</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>さ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>な</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>こ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>え</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>で</text></lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>D</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>う</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>を</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>う</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>っ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <direction placement="above"><direction-type><rehearsal>B</rehearsal></direction-type></direction>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>か</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ぜ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>が</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ふ</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>い</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>て</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>も</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>こ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>こ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ろ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>は</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>あ</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>か</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ふ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>り</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>の</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>う</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>た</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>が</text></lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>そ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ら</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>に</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ひ</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>び</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>36</duration>
+        <voice>1</voice>
+        <type>half</type><dot/>
+        <notations><fermata type="upright"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>く</text></lyric>
+      </note>
+      <barline location="right"><bar-style>light-heavy</bar-style></barline>
+    </measure>
+  </part>
+  <part id="P2">
+    <measure number="1">
+      <attributes><divisions>12</divisions><key><fifths>-1</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>C</step><octave>5</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations><fermata type="upright"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+      <barline location="right"><bar-style>light-heavy</bar-style></barline>
+    </measure>
+  </part>
+  <part id="P3">
+    <measure number="1">
+      <attributes><divisions>12</divisions><key><fifths>-1</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>A</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations><fermata type="upright"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+      <barline location="right"><bar-style>light-heavy</bar-style></barline>
+    </measure>
+  </part>
+  <part id="P4">
+    <measure number="1">
+      <attributes><divisions>12</divisions><key><fifths>-1</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line><clef-octave-change>-1</clef-octave-change></clef></attributes>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>E</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ワ</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>F</step><octave>4</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations><fermata type="upright"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>ウー</text></lyric>
+      </note>
+      <barline location="right"><bar-style>light-heavy</bar-style></barline>
+    </measure>
+  </part>
+  <part id="P5">
+    <measure number="1">
+      <attributes><divisions>12</divisions><key><fifths>-1</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>F</sign><line>4</line></clef></attributes>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>E</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>A</step><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <pitch><step>G</step><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>D</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>G</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>18</duration>
+        <voice>1</voice>
+        <type>quarter</type><dot/>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥ</text></lyric>
+      </note>
+      <note>
+        <pitch><step>C</step><octave>3</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <pitch><step>F</step><octave>2</octave></pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <notations><fermata type="upright"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>ドゥン</text></lyric>
+      </note>
+      <barline location="right"><bar-style>light-heavy</bar-style></barline>
+    </measure>
+  </part>
+  <part id="P6">
+    <measure number="1">
+      <attributes><divisions>12</divisions><key><fifths>-1</fifths><mode>major</mode></key><time><beats>4</beats><beat-type>4</beat-type></time><clef><sign>percussion</sign><line>2</line></clef></attributes>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="2">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="3">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="4">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="5">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="6">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="7">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="8">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>3</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>16th</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>3</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>16th</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>3</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>16th</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>3</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>16th</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+    </measure>
+    <measure number="9">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="10">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="11">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="12">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="13">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="14">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="15">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched>
+        <duration>6</duration>
+        <instrument id="P6-H"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <notehead>x</notehead>
+        <lyric number="1"><syllabic>single</syllabic><text>ツ</text></lyric>
+      </note>
+    </measure>
+    <measure number="16">
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>12</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched>
+        <duration>12</duration>
+        <instrument id="P6-S"/>
+        <voice>1</voice>
+        <type>quarter</type>
+        <lyric number="1"><syllabic>single</syllabic><text>カ</text></lyric>
+      </note>
+      <note>
+        <unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched>
+        <duration>24</duration>
+        <instrument id="P6-K"/>
+        <voice>1</voice>
+        <type>half</type>
+        <notations><fermata type="upright"/></notations>
+        <lyric number="1"><syllabic>single</syllabic><text>ブ</text></lyric>
+      </note>
+      <barline location="right"><bar-style>light-heavy</bar-style></barline>
+    </measure>
+  </part>
+</score-partwise>
